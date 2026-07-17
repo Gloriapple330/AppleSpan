@@ -1,0 +1,3116 @@
+{
+  "version": "1.0",
+  "name": "AppleSpan 内置词库",
+  "totalWords": 60,
+  "created": "2026-07-09",
+  "words": [
+    {
+      "id": "ser",
+      "spanish": "ser",
+      "phonetic": "/ser/",
+      "pos": "v.",
+      "chinese": "是（本质、永久特征）",
+      "examples": [
+        {
+          "es": "Quiero ser médico.",
+          "zh": "我想成为医生。",
+          "source": ""
+        },
+        {
+          "es": "Ella es muy inteligente.",
+          "zh": "她非常聪明。",
+          "source": ""
+        },
+        {
+          "es": "Eres mi mejor amigo.",
+          "zh": "你是我最好的朋友。",
+          "source": ""
+        },
+        {
+          "es": "Somos de México.",
+          "zh": "我们来自墨西哥。",
+          "source": ""
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "ser de (来自)",
+        "ser capaz de (能够)",
+        "es decir (也就是说)"
+      ],
+      "conjugations": {
+        "present": [
+          "soy",
+          "eres",
+          "es",
+          "somos",
+          "sois",
+          "son"
+        ],
+        "preterite": [
+          "fui",
+          "fuiste",
+          "fue",
+          "fuimos",
+          "fuisteis",
+          "fueron"
+        ],
+        "imperfect": [
+          "era",
+          "eras",
+          "era",
+          "éramos",
+          "erais",
+          "eran"
+        ]
+      }
+    },
+    {
+      "id": "estar",
+      "spanish": "estar",
+      "phonetic": "/esˈtaɾ/",
+      "pos": "v.",
+      "chinese": "在；处于（状态、位置）",
+      "examples": [
+        {
+          "es": "¿Cómo estás?",
+          "zh": "你好吗？",
+          "source": ""
+        },
+        {
+          "es": "Madrid está en España.",
+          "zh": "马德里在西班牙。",
+          "source": ""
+        },
+        {
+          "es": "Estoy muy cansado hoy.",
+          "zh": "我今天很累。",
+          "source": ""
+        },
+        {
+          "es": "La tienda está cerrada.",
+          "zh": "商店关门了。",
+          "source": ""
+        },
+        {
+          "es": "Estamos de vacaciones.",
+          "zh": "我们在度假。",
+          "source": ""
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "estar bien/mal (好/不好)",
+        "estar de acuerdo (同意)",
+        "estar en casa (在家)"
+      ],
+      "conjugations": {
+        "present": [
+          "estoy",
+          "estás",
+          "está",
+          "estamos",
+          "estáis",
+          "están"
+        ],
+        "preterite": [
+          "estuve",
+          "estuviste",
+          "estuvo",
+          "estuvimos",
+          "estuvisteis",
+          "estuvieron"
+        ],
+        "imperfect": [
+          "estaba",
+          "estabas",
+          "estaba",
+          "estábamos",
+          "estabais",
+          "estaban"
+        ]
+      }
+    },
+    {
+      "id": "tener",
+      "spanish": "tener",
+      "phonetic": "/teˈneɾ/",
+      "pos": "v.",
+      "chinese": "有；拥有",
+      "examples": [
+        {
+          "es": "Tengo dos hermanos.",
+          "zh": "我有两个兄弟姐妹。",
+          "source": ""
+        },
+        {
+          "es": "¿Tienes hambre?",
+          "zh": "你饿了吗？",
+          "source": ""
+        },
+        {
+          "es": "Tiene que estudiar más.",
+          "zh": "他/她必须多学习。",
+          "source": ""
+        },
+        {
+          "es": "Tienes razón.",
+          "zh": "你说得对。",
+          "source": ""
+        },
+        {
+          "es": "Tengo sueño.",
+          "zh": "我困了。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "poseer"
+      ],
+      "antonyms": [
+        "carecer"
+      ],
+      "collocations": [
+        "tener que (必须)",
+        "tener ganas de (想要)",
+        "tener miedo (害怕)",
+        "tener razón (说得对)"
+      ],
+      "conjugations": {
+        "present": [
+          "tengo",
+          "tienes",
+          "tiene",
+          "tenemos",
+          "tenéis",
+          "tienen"
+        ],
+        "preterite": [
+          "tuve",
+          "tuviste",
+          "tuvo",
+          "tuvimos",
+          "tuvisteis",
+          "tuvieron"
+        ],
+        "imperfect": [
+          "tenía",
+          "tenías",
+          "tenía",
+          "teníamos",
+          "teníais",
+          "tenían"
+        ]
+      }
+    },
+    {
+      "id": "hacer",
+      "spanish": "hacer",
+      "phonetic": "/aˈθeɾ/",
+      "pos": "v.",
+      "chinese": "做；制作；使",
+      "examples": [
+        {
+          "es": "¿Qué haces?",
+          "zh": "你在做什么？",
+          "source": ""
+        },
+        {
+          "es": "Hace mucho calor hoy.",
+          "zh": "今天很热。",
+          "source": ""
+        },
+        {
+          "es": "Voy a hacer la cena.",
+          "zh": "我要做晚饭。",
+          "source": ""
+        },
+        {
+          "es": "No sé qué hacer.",
+          "zh": "我不知道该怎么办。",
+          "source": ""
+        },
+        {
+          "es": "Hicimos un pastel.",
+          "zh": "我们做了一个蛋糕。",
+          "source": ""
+        },
+        {
+          "es": "Hace frío esta noche.",
+          "zh": "今晚很冷。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "realizar"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "hacer falta (需要)",
+        "hacer deporte (做运动)",
+        "hace + tiempo (时间表达)"
+      ],
+      "conjugations": {
+        "present": [
+          "hago",
+          "haces",
+          "hace",
+          "hacemos",
+          "hacéis",
+          "hacen"
+        ],
+        "preterite": [
+          "hice",
+          "hiciste",
+          "hizo",
+          "hicimos",
+          "hicisteis",
+          "hicieron"
+        ],
+        "imperfect": [
+          "hacía",
+          "hacías",
+          "hacía",
+          "hacíamos",
+          "hacíais",
+          "hacían"
+        ]
+      }
+    },
+    {
+      "id": "ir",
+      "spanish": "ir",
+      "phonetic": "/iɾ/",
+      "pos": "v.",
+      "chinese": "去",
+      "examples": [
+        {
+          "es": "Voy a la escuela.",
+          "zh": "我去学校。",
+          "source": ""
+        },
+        {
+          "es": "Vamos a comer.",
+          "zh": "我们去吃饭吧。",
+          "source": ""
+        },
+        {
+          "es": "¿Cómo te va?",
+          "zh": "你怎么样？",
+          "source": ""
+        },
+        {
+          "es": "¡Vamos!",
+          "zh": "走吧！",
+          "source": ""
+        },
+        {
+          "es": "Fui al supermercado.",
+          "zh": "我去了超市。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "dirigirse"
+      ],
+      "antonyms": [
+        "venir"
+      ],
+      "collocations": [
+        "ir a + infinitivo (将要做)",
+        "ir de compras (去购物)",
+        "ir al médico (去看医生)"
+      ],
+      "conjugations": {
+        "present": [
+          "voy",
+          "vas",
+          "va",
+          "vamos",
+          "vais",
+          "van"
+        ],
+        "preterite": [
+          "fui",
+          "fuiste",
+          "fue",
+          "fuimos",
+          "fuisteis",
+          "fueron"
+        ],
+        "imperfect": [
+          "iba",
+          "ibas",
+          "iba",
+          "íbamos",
+          "ibais",
+          "iban"
+        ]
+      }
+    },
+    {
+      "id": "decir",
+      "spanish": "decir",
+      "phonetic": "/deˈθiɾ/",
+      "pos": "v.",
+      "chinese": "说；告诉",
+      "examples": [
+        {
+          "es": "¿Qué dijiste?",
+          "zh": "你说了什么？",
+          "source": ""
+        },
+        {
+          "es": "Me dijo que vendría.",
+          "zh": "他/她跟我说会来。",
+          "source": ""
+        },
+        {
+          "es": "Se dice que va a llover.",
+          "zh": "据说要下雨了。",
+          "source": ""
+        },
+        {
+          "es": "Dime la verdad.",
+          "zh": "告诉我真相。",
+          "source": ""
+        },
+        {
+          "es": "No digas eso.",
+          "zh": "别那么说。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "hablar",
+        "comunicar"
+      ],
+      "antonyms": [
+        "callar"
+      ],
+      "collocations": [
+        "decir la verdad (说实话)",
+        "decir que (说……)",
+        "querer decir (意思是)"
+      ],
+      "conjugations": {
+        "present": [
+          "digo",
+          "dices",
+          "dice",
+          "decimos",
+          "decís",
+          "dicen"
+        ],
+        "preterite": [
+          "dije",
+          "dijiste",
+          "dijo",
+          "dijimos",
+          "dijisteis",
+          "dijeron"
+        ],
+        "imperfect": [
+          "decía",
+          "decías",
+          "decía",
+          "decíamos",
+          "decíais",
+          "decían"
+        ]
+      }
+    },
+    {
+      "id": "poder",
+      "spanish": "poder",
+      "phonetic": "/poˈdeɾ/",
+      "pos": "v.",
+      "chinese": "能；可以",
+      "examples": [
+        {
+          "es": "¿Puedes ayudarme?",
+          "zh": "你能帮我吗？",
+          "source": ""
+        },
+        {
+          "es": "No puedo dormir.",
+          "zh": "我睡不着。",
+          "source": ""
+        },
+        {
+          "es": "Puede ser verdad.",
+          "zh": "可能是真的。",
+          "source": ""
+        },
+        {
+          "es": "Se puede fumar aquí.",
+          "zh": "这里可以吸烟。",
+          "source": ""
+        },
+        {
+          "es": "No pude terminar.",
+          "zh": "我没能完成。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "ser capaz de"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "poder + infinitivo (可以做某事)",
+        "no poder más (受不了了)",
+        "puede ser (可能是)"
+      ],
+      "conjugations": {
+        "present": [
+          "puedo",
+          "puedes",
+          "puede",
+          "podemos",
+          "podéis",
+          "pueden"
+        ],
+        "preterite": [
+          "pude",
+          "pudiste",
+          "pudo",
+          "pudimos",
+          "pudisteis",
+          "pudieron"
+        ],
+        "imperfect": [
+          "podía",
+          "podías",
+          "podía",
+          "podíamos",
+          "podíais",
+          "podían"
+        ]
+      }
+    },
+    {
+      "id": "ver",
+      "spanish": "ver",
+      "phonetic": "/beɾ/",
+      "pos": "v.",
+      "chinese": "看；看见",
+      "examples": [
+        {
+          "es": "¿Ves la televisión?",
+          "zh": "你看电视吗？",
+          "source": ""
+        },
+        {
+          "es": "Nos vemos mañana.",
+          "zh": "明天见。",
+          "source": ""
+        },
+        {
+          "es": "Ya lo veré.",
+          "zh": "我看看吧。",
+          "source": ""
+        },
+        {
+          "es": "Ya lo veo.",
+          "zh": "我看见了。",
+          "source": ""
+        },
+        {
+          "es": "Vamos a ver una película.",
+          "zh": "我们去看电影吧。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "mirar",
+        "observar"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "a ver (让我看看)",
+        "verse bien/mal (看起来好/不好)",
+        "ya veremos (走着瞧)"
+      ],
+      "conjugations": {
+        "present": [
+          "veo",
+          "ves",
+          "ve",
+          "vemos",
+          "veis",
+          "ven"
+        ],
+        "preterite": [
+          "vi",
+          "viste",
+          "vio",
+          "vimos",
+          "visteis",
+          "vieron"
+        ],
+        "imperfect": [
+          "veía",
+          "veías",
+          "veía",
+          "veíamos",
+          "veíais",
+          "veían"
+        ]
+      }
+    },
+    {
+      "id": "dar",
+      "spanish": "dar",
+      "phonetic": "/daɾ/",
+      "pos": "v.",
+      "chinese": "给；给予",
+      "examples": [
+        {
+          "es": "Dame un momento.",
+          "zh": "给我一点时间。",
+          "source": ""
+        },
+        {
+          "es": "Me da igual.",
+          "zh": "我无所谓。",
+          "source": ""
+        },
+        {
+          "es": "La ventana da a la calle.",
+          "zh": "窗户朝向街道。",
+          "source": ""
+        },
+        {
+          "es": "Me das miedo.",
+          "zh": "你吓到我了。",
+          "source": ""
+        },
+        {
+          "es": "Le di un regalo.",
+          "zh": "我给了他/她一个礼物。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "entregar",
+        "ofrecer"
+      ],
+      "antonyms": [
+        "quitar",
+        "recibir"
+      ],
+      "collocations": [
+        "dar las gracias (感谢)",
+        "dar un paseo (散步)",
+        "darse cuenta de (意识到)"
+      ],
+      "conjugations": {
+        "present": [
+          "doy",
+          "das",
+          "da",
+          "damos",
+          "dais",
+          "dan"
+        ],
+        "preterite": [
+          "di",
+          "diste",
+          "dio",
+          "dimos",
+          "disteis",
+          "dieron"
+        ],
+        "imperfect": [
+          "daba",
+          "dabas",
+          "daba",
+          "dábamos",
+          "dabais",
+          "daban"
+        ]
+      }
+    },
+    {
+      "id": "saber",
+      "spanish": "saber",
+      "phonetic": "/saˈβeɾ/",
+      "pos": "v.",
+      "chinese": "知道；会（技能）",
+      "examples": [
+        {
+          "es": "No lo sé.",
+          "zh": "我不知道。",
+          "source": ""
+        },
+        {
+          "es": "¿Sabes nadar?",
+          "zh": "你会游泳吗？",
+          "source": ""
+        },
+        {
+          "es": "Esta sopa sabe bien.",
+          "zh": "这汤味道很好。",
+          "source": ""
+        },
+        {
+          "es": "Ya lo sabía.",
+          "zh": "我早就知道了。",
+          "source": ""
+        },
+        {
+          "es": "No sabe a nada.",
+          "zh": "什么味道都没有。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "conocer"
+      ],
+      "antonyms": [
+        "ignorar"
+      ],
+      "collocations": [
+        "saber + infinitivo (会做某事)",
+        "que yo sepa (据我所知)",
+        "saber a (有……味道)"
+      ],
+      "conjugations": {
+        "present": [
+          "sé",
+          "sabes",
+          "sabe",
+          "sabemos",
+          "sabéis",
+          "saben"
+        ],
+        "preterite": [
+          "supe",
+          "supiste",
+          "supo",
+          "supimos",
+          "supisteis",
+          "supieron"
+        ],
+        "imperfect": [
+          "sabía",
+          "sabías",
+          "sabía",
+          "sabíamos",
+          "sabíais",
+          "sabían"
+        ]
+      }
+    },
+    {
+      "id": "querer",
+      "spanish": "querer",
+      "phonetic": "/keˈɾeɾ/",
+      "pos": "v.",
+      "chinese": "想要；爱",
+      "examples": [
+        {
+          "es": "Te quiero.",
+          "zh": "我爱你。",
+          "source": ""
+        },
+        {
+          "es": "Quiero aprender español.",
+          "zh": "我想学西班牙语。",
+          "source": ""
+        },
+        {
+          "es": "¿Quieres venir conmigo?",
+          "zh": "你想跟我来吗？",
+          "source": ""
+        },
+        {
+          "es": "Te quiero mucho.",
+          "zh": "我很爱你。",
+          "source": ""
+        },
+        {
+          "es": "Quiero agua, por favor.",
+          "zh": "请给我水。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "desear",
+        "amar"
+      ],
+      "antonyms": [
+        "odiar"
+      ],
+      "collocations": [
+        "querer + infinitivo (想做某事)",
+        "sin querer (不小心)",
+        "querer decir (意思是)"
+      ],
+      "conjugations": {
+        "present": [
+          "quiero",
+          "quieres",
+          "quiere",
+          "queremos",
+          "queréis",
+          "quieren"
+        ],
+        "preterite": [
+          "quise",
+          "quisiste",
+          "quiso",
+          "quisimos",
+          "quisisteis",
+          "quisieron"
+        ],
+        "imperfect": [
+          "quería",
+          "querías",
+          "quería",
+          "queríamos",
+          "queríais",
+          "querían"
+        ]
+      }
+    },
+    {
+      "id": "llegar",
+      "spanish": "llegar",
+      "phonetic": "/ʎeˈɣaɾ/",
+      "pos": "v.",
+      "chinese": "到达；来到",
+      "examples": [
+        {
+          "es": "Llegué tarde a la reunión.",
+          "zh": "我开会迟到了。",
+          "source": ""
+        },
+        {
+          "es": "¿A qué hora llegas?",
+          "zh": "你几点到？",
+          "source": ""
+        },
+        {
+          "es": "Por fin llegó el verano.",
+          "zh": "夏天终于来了。",
+          "source": ""
+        },
+        {
+          "es": "Llegamos tarde.",
+          "zh": "我们迟到了。",
+          "source": ""
+        },
+        {
+          "es": "El paquete llegó ayer.",
+          "zh": "包裹昨天到了。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "arribar",
+        "alcanzar"
+      ],
+      "antonyms": [
+        "salir",
+        "irse"
+      ],
+      "collocations": [
+        "llegar a ser (成为)",
+        "llegar a tiempo (准时到)",
+        "llegar a + infinitivo (终于做到)"
+      ],
+      "conjugations": {
+        "present": [
+          "llego",
+          "llegas",
+          "llega",
+          "llegamos",
+          "llegáis",
+          "llegan"
+        ],
+        "preterite": [
+          "llegué",
+          "llegaste",
+          "llegó",
+          "llegamos",
+          "llegasteis",
+          "llegaron"
+        ],
+        "imperfect": [
+          "llegaba",
+          "llegabas",
+          "llegaba",
+          "llegábamos",
+          "llegabais",
+          "llegaban"
+        ]
+      }
+    },
+    {
+      "id": "pasar",
+      "spanish": "pasar",
+      "phonetic": "/paˈsaɾ/",
+      "pos": "v.",
+      "chinese": "经过；发生；度过",
+      "examples": [
+        {
+          "es": "¿Qué pasó?",
+          "zh": "发生了什么？",
+          "source": ""
+        },
+        {
+          "es": "Pasa, por favor.",
+          "zh": "请进。",
+          "source": ""
+        },
+        {
+          "es": "Voy a pasar el fin de semana en casa.",
+          "zh": "我周末要在家里过。",
+          "source": ""
+        },
+        {
+          "es": "¿Qué te pasa?",
+          "zh": "你怎么了？",
+          "source": ""
+        },
+        {
+          "es": "Pasé por tu casa.",
+          "zh": "我经过了你家。",
+          "source": ""
+        },
+        {
+          "es": "Lo pasé muy bien.",
+          "zh": "我玩得很开心。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "ocurrir",
+        "suceder"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "pasar tiempo (度过时间)",
+        "pasar por (经过)",
+        "pasarlo bien (玩得开心)",
+        "¿qué pasa? (怎么了)"
+      ],
+      "conjugations": {
+        "present": [
+          "paso",
+          "pasas",
+          "pasa",
+          "pasamos",
+          "pasáis",
+          "pasan"
+        ],
+        "preterite": [
+          "pasé",
+          "pasaste",
+          "pasó",
+          "pasamos",
+          "pasteis",
+          "pasaron"
+        ],
+        "imperfect": [
+          "pasaba",
+          "pasabas",
+          "pasaba",
+          "pasábamos",
+          "pasabais",
+          "pasaban"
+        ]
+      }
+    },
+    {
+      "id": "deber",
+      "spanish": "deber",
+      "phonetic": "/deˈβeɾ/",
+      "pos": "v.",
+      "chinese": "应该；欠",
+      "examples": [
+        {
+          "es": "Debes estudiar más.",
+          "zh": "你应该多学习。",
+          "source": ""
+        },
+        {
+          "es": "Debe de estar en casa.",
+          "zh": "他/她应该在家。",
+          "source": ""
+        },
+        {
+          "es": "Me debes 10 euros.",
+          "zh": "你欠我10欧元。",
+          "source": ""
+        },
+        {
+          "es": "Deberías descansar.",
+          "zh": "你应该休息。",
+          "source": ""
+        },
+        {
+          "es": "Deben de ser las ocho.",
+          "zh": "应该八点了吧。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "tener que"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "deber + infinitivo (应该做)",
+        "deber de (推测)",
+        "deber dinero (欠钱)"
+      ],
+      "conjugations": {
+        "present": [
+          "debo",
+          "debes",
+          "debe",
+          "debemos",
+          "debéis",
+          "deben"
+        ],
+        "preterite": [
+          "debí",
+          "debiste",
+          "debió",
+          "debimos",
+          "debisteis",
+          "debieron"
+        ],
+        "imperfect": [
+          "debía",
+          "debías",
+          "debía",
+          "debíamos",
+          "debíais",
+          "debían"
+        ]
+      }
+    },
+    {
+      "id": "poner",
+      "spanish": "poner",
+      "phonetic": "/poˈneɾ/",
+      "pos": "v.",
+      "chinese": "放；放置",
+      "examples": [
+        {
+          "es": "Pon la mesa, por favor.",
+          "zh": "请摆桌子。",
+          "source": ""
+        },
+        {
+          "es": "Me pongo nervioso.",
+          "zh": "我变得紧张。",
+          "source": ""
+        },
+        {
+          "es": "¿Dónde pongo esto?",
+          "zh": "我把这个放哪里？",
+          "source": ""
+        },
+        {
+          "es": "Pon la música.",
+          "zh": "放音乐吧。",
+          "source": ""
+        },
+        {
+          "es": "Se puso triste.",
+          "zh": "他/她变得伤心。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "colocar"
+      ],
+      "antonyms": [
+        "quitar"
+      ],
+      "collocations": [
+        "ponerse + adj. (变得)",
+        "poner la mesa (摆餐具)",
+        "poner atención (注意)"
+      ],
+      "conjugations": {
+        "present": [
+          "pongo",
+          "pones",
+          "pone",
+          "ponemos",
+          "ponéis",
+          "ponen"
+        ],
+        "preterite": [
+          "puse",
+          "pusiste",
+          "puso",
+          "pusimos",
+          "pusisteis",
+          "pusieron"
+        ],
+        "imperfect": [
+          "ponía",
+          "ponías",
+          "ponía",
+          "poníamos",
+          "poníais",
+          "ponían"
+        ]
+      }
+    },
+    {
+      "id": "parecer",
+      "spanish": "parecer",
+      "phonetic": "/paɾeˈθeɾ/",
+      "pos": "v.",
+      "chinese": "似乎；好像",
+      "examples": [
+        {
+          "es": "Me parece bien.",
+          "zh": "我觉得挺好的。",
+          "source": ""
+        },
+        {
+          "es": "Parece fácil.",
+          "zh": "看起来很容易。",
+          "source": ""
+        },
+        {
+          "es": "¿Qué te parece?",
+          "zh": "你觉得怎么样？",
+          "source": ""
+        },
+        {
+          "es": "Pareces cansado.",
+          "zh": "你看起来很累。",
+          "source": ""
+        },
+        {
+          "es": "Me parece caro.",
+          "zh": "我觉得贵。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "semejar"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "parecerse a (长得像)",
+        "me parece que (我觉得)",
+        "al parecer (似乎)"
+      ],
+      "conjugations": {
+        "present": [
+          "parezco",
+          "pareces",
+          "parece",
+          "parecemos",
+          "parecéis",
+          "parecen"
+        ],
+        "preterite": [
+          "parecí",
+          "pareciste",
+          "pareció",
+          "parecimos",
+          "parecisteis",
+          "parecieron"
+        ],
+        "imperfect": [
+          "parecía",
+          "parecías",
+          "parecía",
+          "parecíamos",
+          "parecíais",
+          "parecían"
+        ]
+      }
+    },
+    {
+      "id": "creer",
+      "spanish": "creer",
+      "phonetic": "/kɾeˈeɾ/",
+      "pos": "v.",
+      "chinese": "相信；认为",
+      "examples": [
+        {
+          "es": "No te creo.",
+          "zh": "我不相信你。",
+          "source": ""
+        },
+        {
+          "es": "Creo que sí.",
+          "zh": "我想是的。",
+          "source": ""
+        },
+        {
+          "es": "¿Crees en Dios?",
+          "zh": "你信上帝吗？",
+          "source": ""
+        },
+        {
+          "es": "No puedo creerlo.",
+          "zh": "我不敢相信。",
+          "source": ""
+        },
+        {
+          "es": "Creo que va a llover.",
+          "zh": "我觉得要下雨了。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "pensar",
+        "opinar"
+      ],
+      "antonyms": [
+        "dudar"
+      ],
+      "collocations": [
+        "creer que (认为)",
+        "creer en (相信/信仰)",
+        "no creer (不信)"
+      ],
+      "conjugations": {
+        "present": [
+          "creo",
+          "crees",
+          "cree",
+          "creemos",
+          "creéis",
+          "creen"
+        ],
+        "preterite": [
+          "creí",
+          "creíste",
+          "creyó",
+          "creímos",
+          "creísteis",
+          "creyeron"
+        ],
+        "imperfect": [
+          "creía",
+          "creías",
+          "creía",
+          "creíamos",
+          "creíais",
+          "creían"
+        ]
+      }
+    },
+    {
+      "id": "hablar",
+      "spanish": "hablar",
+      "phonetic": "/aˈβlaɾ/",
+      "pos": "v.",
+      "chinese": "说话；讲（语言）",
+      "examples": [
+        {
+          "es": "¿Hablas español?",
+          "zh": "你说西班牙语吗？",
+          "source": ""
+        },
+        {
+          "es": "Hablaremos mañana.",
+          "zh": "我们明天谈。",
+          "source": ""
+        },
+        {
+          "es": "¿Puedes hablar más despacio?",
+          "zh": "你能说慢一点吗？",
+          "source": ""
+        },
+        {
+          "es": "No me hables así.",
+          "zh": "别这样跟我说话。",
+          "source": ""
+        },
+        {
+          "es": "Hablemos en español.",
+          "zh": "我们说西语吧。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "conversar",
+        "platicar"
+      ],
+      "antonyms": [
+        "callar"
+      ],
+      "collocations": [
+        "hablar español (说西语)",
+        "hablar con (跟……说话)",
+        "hablar de (谈论)",
+        "ni hablar (没门)"
+      ],
+      "conjugations": {
+        "present": [
+          "hablo",
+          "hablas",
+          "habla",
+          "hablamos",
+          "habláis",
+          "hablan"
+        ],
+        "preterite": [
+          "hablé",
+          "hablaste",
+          "habló",
+          "hablamos",
+          "hablasteis",
+          "hablaron"
+        ],
+        "imperfect": [
+          "hablaba",
+          "hablabas",
+          "hablaba",
+          "hablábamos",
+          "hablabais",
+          "hablaban"
+        ]
+      }
+    },
+    {
+      "id": "llevar",
+      "spanish": "llevar",
+      "phonetic": "/ʎeˈβaɾ/",
+      "pos": "v.",
+      "chinese": "带；穿；花费（时间）",
+      "examples": [
+        {
+          "es": "Llevo tres años aquí.",
+          "zh": "我在这里三年了。",
+          "source": ""
+        },
+        {
+          "es": "¿Llevas dinero?",
+          "zh": "你带钱了吗？",
+          "source": ""
+        },
+        {
+          "es": "Lleva una camisa azul.",
+          "zh": "他/她穿了一件蓝色衬衫。",
+          "source": ""
+        },
+        {
+          "es": "Llevo esperando una hora.",
+          "zh": "我等了一个小时了。",
+          "source": ""
+        },
+        {
+          "es": "¿Qué llevas en la mochila?",
+          "zh": "你背包里带了什么？",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "transportar",
+        "traer"
+      ],
+      "antonyms": [
+        "dejar"
+      ],
+      "collocations": [
+        "llevar + tiempo (做某事多久了)",
+        "llevar a cabo (实施)",
+        "llevarse bien/mal (相处得好/不好)"
+      ],
+      "conjugations": {
+        "present": [
+          "llevo",
+          "llevas",
+          "lleva",
+          "llevamos",
+          "lleváis",
+          "llevan"
+        ],
+        "preterite": [
+          "llevé",
+          "llevaste",
+          "llevó",
+          "llevamos",
+          "llevasteis",
+          "llevaron"
+        ],
+        "imperfect": [
+          "llevaba",
+          "llevabas",
+          "llevaba",
+          "llevábamos",
+          "llevabais",
+          "llevaban"
+        ]
+      }
+    },
+    {
+      "id": "venir",
+      "spanish": "venir",
+      "phonetic": "/beˈniɾ/",
+      "pos": "v.",
+      "chinese": "来",
+      "examples": [
+        {
+          "es": "Ven aquí.",
+          "zh": "过来这里。",
+          "source": ""
+        },
+        {
+          "es": "¿Vienes a la fiesta?",
+          "zh": "你来参加派对吗？",
+          "source": ""
+        },
+        {
+          "es": "Ya vengo.",
+          "zh": "我马上回来。",
+          "source": ""
+        },
+        {
+          "es": "Vengo del trabajo.",
+          "zh": "我下班过来。",
+          "source": ""
+        },
+        {
+          "es": "¿Vienes con nosotros?",
+          "zh": "你跟我们一起来吗？",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "llegar",
+        "acercarse"
+      ],
+      "antonyms": [
+        "ir",
+        "irse"
+      ],
+      "collocations": [
+        "venir de (来自)",
+        "venir bien/mal (合适/不合适)",
+        "el año que viene (明年)"
+      ],
+      "conjugations": {
+        "present": [
+          "vengo",
+          "vienes",
+          "viene",
+          "venimos",
+          "venís",
+          "vienen"
+        ],
+        "preterite": [
+          "vine",
+          "viniste",
+          "vino",
+          "vinimos",
+          "vinisteis",
+          "vinieron"
+        ],
+        "imperfect": [
+          "venía",
+          "venías",
+          "venía",
+          "veníamos",
+          "veníais",
+          "venían"
+        ]
+      }
+    },
+    {
+      "id": "tiempo",
+      "spanish": "tiempo",
+      "phonetic": "/ˈtjempo/",
+      "pos": "n.m.",
+      "chinese": "时间；天气",
+      "examples": [
+        {
+          "es": "No tengo tiempo.",
+          "zh": "我没有时间。",
+          "source": ""
+        },
+        {
+          "es": "¿Qué tiempo hace?",
+          "zh": "天气怎么样？",
+          "source": ""
+        },
+        {
+          "es": "Hace buen tiempo.",
+          "zh": "天气很好。",
+          "source": ""
+        },
+        {
+          "es": "Llegaste justo a tiempo.",
+          "zh": "你刚好准时到了。",
+          "source": ""
+        },
+        {
+          "es": "Perdí la noción del tiempo.",
+          "zh": "我忘了时间。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "rato",
+        "época"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "a tiempo (准时)",
+        "tiempo libre (空闲时间)",
+        "pasar el tiempo (打发时间)",
+        "al mismo tiempo (同时)"
+      ]
+    },
+    {
+      "id": "día",
+      "spanish": "día",
+      "phonetic": "/ˈdia/",
+      "pos": "n.m.",
+      "chinese": "天；日；白天",
+      "examples": [
+        {
+          "es": "Buenos días.",
+          "zh": "早上好。",
+          "source": ""
+        },
+        {
+          "es": "¿Qué día es hoy?",
+          "zh": "今天星期几？",
+          "source": ""
+        },
+        {
+          "es": "Un día más.",
+          "zh": "又是一天。",
+          "source": ""
+        },
+        {
+          "es": "Hace un día precioso.",
+          "zh": "今天天气真好。",
+          "source": ""
+        },
+        {
+          "es": "Algún día lo entenderás.",
+          "zh": "总有一天你会明白的。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "jornada"
+      ],
+      "antonyms": [
+        "noche"
+      ],
+      "collocations": [
+        "todos los días (每天)",
+        "al día siguiente (第二天)",
+        "hoy en día (当今)",
+        "día a día (日复一日)"
+      ]
+    },
+    {
+      "id": "vez",
+      "spanish": "vez",
+      "phonetic": "/beθ/",
+      "pos": "n.f.",
+      "chinese": "次；回",
+      "examples": [
+        {
+          "es": "Una vez más.",
+          "zh": "再来一次。",
+          "source": ""
+        },
+        {
+          "es": "A veces voy al cine.",
+          "zh": "我有时去电影院。",
+          "source": ""
+        },
+        {
+          "es": "Esta vez no.",
+          "zh": "这次不行。",
+          "source": ""
+        },
+        {
+          "es": "Cada vez mejor.",
+          "zh": "越来越好。",
+          "source": ""
+        },
+        {
+          "es": "Había una vez un rey.",
+          "zh": "从前有一个国王。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "ocasión"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "a veces (有时)",
+        "de vez en cuando (偶尔)",
+        "una vez (一次)",
+        "tal vez (也许)",
+        "en vez de (代替)"
+      ]
+    },
+    {
+      "id": "año",
+      "spanish": "año",
+      "phonetic": "/ˈaɲo/",
+      "pos": "n.m.",
+      "chinese": "年",
+      "examples": [
+        {
+          "es": "Feliz Año Nuevo.",
+          "zh": "新年快乐。",
+          "source": ""
+        },
+        {
+          "es": "Tengo 25 años.",
+          "zh": "我25岁。",
+          "source": ""
+        },
+        {
+          "es": "El año pasado fui a España.",
+          "zh": "去年我去了西班牙。",
+          "source": ""
+        },
+        {
+          "es": "El año que viene viajaré.",
+          "zh": "明年我要去旅行。",
+          "source": ""
+        },
+        {
+          "es": "Nos conocimos hace años.",
+          "zh": "我们多年前认识的。",
+          "source": ""
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "año pasado (去年)",
+        "año que viene (明年)",
+        "cumplir años (过生日)",
+        "tener X años (X岁)"
+      ]
+    },
+    {
+      "id": "cosa",
+      "spanish": "cosa",
+      "phonetic": "/ˈkosa/",
+      "pos": "n.f.",
+      "chinese": "东西；事情",
+      "examples": [
+        {
+          "es": "¿Qué es esa cosa?",
+          "zh": "那个东西是什么？",
+          "source": ""
+        },
+        {
+          "es": "Tengo muchas cosas que hacer.",
+          "zh": "我有很多事要做。",
+          "source": ""
+        },
+        {
+          "es": "Es cosa tuya.",
+          "zh": "那是你的事。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "objeto",
+        "asunto"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "cualquier cosa (任何事)",
+        "cosa de (大约)",
+        "como cosa de (像是)"
+      ]
+    },
+    {
+      "id": "vida",
+      "spanish": "vida",
+      "phonetic": "/ˈbida/",
+      "pos": "n.f.",
+      "chinese": "生活；生命",
+      "examples": [
+        {
+          "es": "Así es la vida.",
+          "zh": "生活就是这样。",
+          "source": ""
+        },
+        {
+          "es": "La vida es bella.",
+          "zh": "生命是美好的。",
+          "source": ""
+        },
+        {
+          "es": "Nunca en la vida.",
+          "zh": "这辈子都不可能。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "existencia"
+      ],
+      "antonyms": [
+        "muerte"
+      ],
+      "collocations": [
+        "toda la vida (一辈子)",
+        "en la vida (生平)",
+        "ganarse la vida (谋生)",
+        "estilo de vida (生活方式)"
+      ]
+    },
+    {
+      "id": "mundo",
+      "spanish": "mundo",
+      "phonetic": "/ˈmundo/",
+      "pos": "n.m.",
+      "chinese": "世界",
+      "examples": [
+        {
+          "es": "El mundo es grande.",
+          "zh": "世界很大。",
+          "source": ""
+        },
+        {
+          "es": "Quiero viajar por el mundo.",
+          "zh": "我想环游世界。",
+          "source": ""
+        },
+        {
+          "es": "No es el fin del mundo.",
+          "zh": "又不是世界末日。",
+          "source": ""
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "todo el mundo (所有人)",
+        "en el mundo (在世界上)",
+        "el tercer mundo (第三世界)"
+      ]
+    },
+    {
+      "id": "gente",
+      "spanish": "gente",
+      "phonetic": "/ˈxente/",
+      "pos": "n.f.",
+      "chinese": "人们；人",
+      "examples": [
+        {
+          "es": "Hay mucha gente.",
+          "zh": "有很多人。",
+          "source": ""
+        },
+        {
+          "es": "La gente está contenta.",
+          "zh": "人们很开心。",
+          "source": ""
+        },
+        {
+          "es": "Es buena gente.",
+          "zh": "他/她是好人。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "personas"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "mucha gente (很多人)",
+        "gente joven (年轻人)",
+        "la gente dice (人们说)"
+      ]
+    },
+    {
+      "id": "casa",
+      "spanish": "casa",
+      "phonetic": "/ˈkasa/",
+      "pos": "n.f.",
+      "chinese": "房子；家",
+      "examples": [
+        {
+          "es": "Estoy en casa.",
+          "zh": "我在家。",
+          "source": ""
+        },
+        {
+          "es": "Vamos a casa.",
+          "zh": "我们回家吧。",
+          "source": ""
+        },
+        {
+          "es": "Mi casa es tu casa.",
+          "zh": "我家就是你家。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "hogar",
+        "vivienda"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "en casa (在家)",
+        "a casa (回家)",
+        "casa de (……的家)",
+        "tareas de casa (家务)"
+      ]
+    },
+    {
+      "id": "trabajo",
+      "spanish": "trabajo",
+      "phonetic": "/tɾaˈβaxo/",
+      "pos": "n.m.",
+      "chinese": "工作",
+      "examples": [
+        {
+          "es": "Voy al trabajo.",
+          "zh": "我去上班。",
+          "source": ""
+        },
+        {
+          "es": "Tengo mucho trabajo.",
+          "zh": "我有很多工作。",
+          "source": ""
+        },
+        {
+          "es": "Busco trabajo.",
+          "zh": "我在找工作。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "empleo",
+        "labor"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "ir al trabajo (去上班)",
+        "trabajo en equipo (团队合作)",
+        "buscar trabajo (找工作)"
+      ]
+    },
+    {
+      "id": "amigo",
+      "spanish": "amigo",
+      "phonetic": "/aˈmiɣo/",
+      "pos": "n.m.",
+      "chinese": "朋友（男性）",
+      "examples": [
+        {
+          "es": "Él es mi mejor amigo.",
+          "zh": "他是我最好的朋友。",
+          "source": ""
+        },
+        {
+          "es": "Tengo muchos amigos.",
+          "zh": "我有很多朋友。",
+          "source": ""
+        },
+        {
+          "es": "Amigos para siempre.",
+          "zh": "永远的朋友。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "compañero",
+        "colega"
+      ],
+      "antonyms": [
+        "enemigo"
+      ],
+      "collocations": [
+        "mejor amigo/a (最好的朋友)",
+        "hacer amigos (交朋友)",
+        "amigo íntimo (密友)"
+      ]
+    },
+    {
+      "id": "niño",
+      "spanish": "niño",
+      "phonetic": "/ˈniɲo/",
+      "pos": "n.m.",
+      "chinese": "孩子；男孩",
+      "examples": [
+        {
+          "es": "El niño juega en el parque.",
+          "zh": "男孩在公园玩。",
+          "source": ""
+        },
+        {
+          "es": "Cuando era niño.",
+          "zh": "我小时候。",
+          "source": ""
+        },
+        {
+          "es": "Hay muchos niños aquí.",
+          "zh": "这里有很多孩子。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "chico",
+        "pequeño"
+      ],
+      "antonyms": [
+        "adulto",
+        "mayor"
+      ],
+      "collocations": [
+        "de niño (小时候)",
+        "niño pequeño (小孩)",
+        "niños y niñas (男孩和女孩)"
+      ]
+    },
+    {
+      "id": "país",
+      "spanish": "país",
+      "phonetic": "/paˈis/",
+      "pos": "n.m.",
+      "chinese": "国家",
+      "examples": [
+        {
+          "es": "¿De qué país eres?",
+          "zh": "你是哪个国家的？",
+          "source": ""
+        },
+        {
+          "es": "España es un país hermoso.",
+          "zh": "西班牙是个美丽的国家。",
+          "source": ""
+        },
+        {
+          "es": "Cada país es diferente.",
+          "zh": "每个国家都不同。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "nación",
+        "estado"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "país de origen (原籍国)",
+        "en todo el país (全国)",
+        "país en desarrollo (发展中国家)"
+      ]
+    },
+    {
+      "id": "agua",
+      "spanish": "agua",
+      "phonetic": "/ˈaɣwa/",
+      "pos": "n.f.",
+      "chinese": "水",
+      "examples": [
+        {
+          "es": "Un vaso de agua, por favor.",
+          "zh": "请给我一杯水。",
+          "source": ""
+        },
+        {
+          "es": "El agua está fría.",
+          "zh": "水是冷的。",
+          "source": ""
+        },
+        {
+          "es": "No hay agua caliente.",
+          "zh": "没有热水。",
+          "source": ""
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "agua potable (饮用水)",
+        "agua mineral (矿泉水)",
+        "agua dulce (淡水)",
+        "agua salada (咸水)"
+      ]
+    },
+    {
+      "id": "mano",
+      "spanish": "mano",
+      "phonetic": "/ˈmano/",
+      "pos": "n.f.",
+      "chinese": "手",
+      "examples": [
+        {
+          "es": "Lávate las manos.",
+          "zh": "洗手。",
+          "source": ""
+        },
+        {
+          "es": "Dame la mano.",
+          "zh": "把手给我。",
+          "source": ""
+        },
+        {
+          "es": "Lo hice a mano.",
+          "zh": "我手工做的。",
+          "source": ""
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "dar la mano (握手/帮忙)",
+        "a mano (手工的/在手边)",
+        "mano derecha/izquierda (右手/左手)",
+        "echar una mano (帮忙)"
+      ]
+    },
+    {
+      "id": "bueno",
+      "spanish": "bueno",
+      "phonetic": "/ˈbweno/",
+      "pos": "adj.",
+      "chinese": "好的；善良的",
+      "examples": [
+        {
+          "es": "Es un buen libro.",
+          "zh": "这是一本好书。",
+          "source": ""
+        },
+        {
+          "es": "Muy bueno.",
+          "zh": "非常好。",
+          "source": ""
+        },
+        {
+          "es": "Bueno, vamos.",
+          "zh": "好吧，我们走吧。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "estupendo",
+        "excelente"
+      ],
+      "antonyms": [
+        "malo"
+      ],
+      "collocations": [
+        "buenos días (早上好)",
+        "buena suerte (祝好运)",
+        "ser bueno en (擅长)"
+      ]
+    },
+    {
+      "id": "malo",
+      "spanish": "malo",
+      "phonetic": "/ˈmalo/",
+      "pos": "adj.",
+      "chinese": "坏的；不好的",
+      "examples": [
+        {
+          "es": "Qué mala suerte.",
+          "zh": "运气真差。",
+          "source": ""
+        },
+        {
+          "es": "Esta comida está mala.",
+          "zh": "这食物不好吃。",
+          "source": ""
+        },
+        {
+          "es": "No es tan malo.",
+          "zh": "没那么糟。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "mal",
+        "pésimo"
+      ],
+      "antonyms": [
+        "bueno"
+      ],
+      "collocations": [
+        "mal tiempo (坏天气)",
+        "mala suerte (坏运气)",
+        "estar malo (生病/坏了)"
+      ]
+    },
+    {
+      "id": "grande",
+      "spanish": "grande",
+      "phonetic": "/ˈɡɾande/",
+      "pos": "adj.",
+      "chinese": "大的；伟大的",
+      "examples": [
+        {
+          "es": "Es una ciudad grande.",
+          "zh": "那是个大城市。",
+          "source": ""
+        },
+        {
+          "es": "Qué grande eres.",
+          "zh": "你长大了（你真棒）。",
+          "source": ""
+        },
+        {
+          "es": "Un gran problema.",
+          "zh": "一个大问题。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "enorme",
+        "gigante"
+      ],
+      "antonyms": [
+        "pequeño"
+      ],
+      "collocations": [
+        "en grande (大规模地)",
+        "más grande (更大)",
+        "un gran + n. (伟大的……)"
+      ]
+    },
+    {
+      "id": "pequeño",
+      "spanish": "pequeño",
+      "phonetic": "/peˈkeɲo/",
+      "pos": "adj.",
+      "chinese": "小的",
+      "examples": [
+        {
+          "es": "Es un perro pequeño.",
+          "zh": "那是一只小狗。",
+          "source": ""
+        },
+        {
+          "es": "Tengo una habitación pequeña.",
+          "zh": "我有一个小房间。",
+          "source": ""
+        },
+        {
+          "es": "Cuando era pequeño.",
+          "zh": "我小时候。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "chico",
+        "diminuto"
+      ],
+      "antonyms": [
+        "grande"
+      ],
+      "collocations": [
+        "más pequeño (更小)",
+        "pequeña empresa (小企业)",
+        "los más pequeños (小孩子们)"
+      ]
+    },
+    {
+      "id": "mucho",
+      "spanish": "mucho",
+      "phonetic": "/ˈmuʧo/",
+      "pos": "adj./adv.",
+      "chinese": "很多；非常",
+      "examples": [
+        {
+          "es": "Muchas gracias.",
+          "zh": "非常感谢。",
+          "source": ""
+        },
+        {
+          "es": "Te quiero mucho.",
+          "zh": "我很爱你。",
+          "source": ""
+        },
+        {
+          "es": "No hay mucha gente.",
+          "zh": "人不多。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "bastante",
+        "abundante"
+      ],
+      "antonyms": [
+        "poco"
+      ],
+      "collocations": [
+        "muchas gracias (非常感谢)",
+        "mucho gusto (很高兴认识你)",
+        "mucho tiempo (很长时间)"
+      ]
+    },
+    {
+      "id": "poco",
+      "spanish": "poco",
+      "phonetic": "/ˈpoko/",
+      "pos": "adj./adv.",
+      "chinese": "少；一点",
+      "examples": [
+        {
+          "es": "Un poco más.",
+          "zh": "再多一点。",
+          "source": ""
+        },
+        {
+          "es": "Hay poca gente.",
+          "zh": "人很少。",
+          "source": ""
+        },
+        {
+          "es": "Poco a poco.",
+          "zh": "一点一点来。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "escaso"
+      ],
+      "antonyms": [
+        "mucho"
+      ],
+      "collocations": [
+        "un poco de (一点)",
+        "poco a poco (逐渐地)",
+        "hace poco (不久前)",
+        "por poco (差点)"
+      ]
+    },
+    {
+      "id": "bien",
+      "spanish": "bien",
+      "phonetic": "/bjen/",
+      "pos": "adv.",
+      "chinese": "好（地）",
+      "examples": [
+        {
+          "es": "Estoy bien.",
+          "zh": "我很好。",
+          "source": ""
+        },
+        {
+          "es": "Hablas muy bien español.",
+          "zh": "你西班牙语说得很好。",
+          "source": ""
+        },
+        {
+          "es": "Todo va a salir bien.",
+          "zh": "一切都会好起来的。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "correctamente"
+      ],
+      "antonyms": [
+        "mal"
+      ],
+      "collocations": [
+        "muy bien (非常好)",
+        "está bien (可以/好吧)",
+        "más bien (确切地说)"
+      ]
+    },
+    {
+      "id": "mal",
+      "spanish": "mal",
+      "phonetic": "/mal/",
+      "pos": "adv.",
+      "chinese": "坏（地）；不好",
+      "examples": [
+        {
+          "es": "Estoy mal.",
+          "zh": "我不舒服/我不好。",
+          "source": ""
+        },
+        {
+          "es": "Lo siento, está mal.",
+          "zh": "抱歉，这不对。",
+          "source": ""
+        },
+        {
+          "es": "Me fue mal en el examen.",
+          "zh": "我考试考砸了。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "malamente"
+      ],
+      "antonyms": [
+        "bien"
+      ],
+      "collocations": [
+        "estar mal (不舒服/不对)",
+        "menos mal (幸亏)",
+        "mal hecho (做得不好)"
+      ]
+    },
+    {
+      "id": "nuevo",
+      "spanish": "nuevo",
+      "phonetic": "/ˈnweβo/",
+      "pos": "adj.",
+      "chinese": "新的",
+      "examples": [
+        {
+          "es": "Feliz año nuevo.",
+          "zh": "新年快乐。",
+          "source": ""
+        },
+        {
+          "es": "Tengo un coche nuevo.",
+          "zh": "我有一辆新车。",
+          "source": ""
+        },
+        {
+          "es": "¿Qué hay de nuevo?",
+          "zh": "有什么新鲜事？",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "reciente",
+        "flamante"
+      ],
+      "antonyms": [
+        "viejo"
+      ],
+      "collocations": [
+        "de nuevo (再次)",
+        "año nuevo (新年)",
+        "nueva vida (新生活)"
+      ]
+    },
+    {
+      "id": "primero",
+      "spanish": "primero",
+      "phonetic": "/pɾiˈmeɾo/",
+      "pos": "adj./adv.",
+      "chinese": "第一；首先",
+      "examples": [
+        {
+          "es": "Es la primera vez.",
+          "zh": "这是第一次。",
+          "source": ""
+        },
+        {
+          "es": "Primero, lava las manos.",
+          "zh": "首先，洗手。",
+          "source": ""
+        },
+        {
+          "es": "Llegó el primero.",
+          "zh": "他/她第一个到了。",
+          "source": ""
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "último"
+      ],
+      "collocations": [
+        "por primera vez (第一次)",
+        "lo primero (首要之事)",
+        "en primer lugar (首先)"
+      ]
+    },
+    {
+      "id": "que",
+      "spanish": "que",
+      "phonetic": "/ke/",
+      "pos": "conj./pron.",
+      "chinese": "那个；比（比较级）；连接词",
+      "examples": [
+        {
+          "es": "Creo que sí.",
+          "zh": "我觉得是。",
+          "source": ""
+        },
+        {
+          "es": "Más grande que esto.",
+          "zh": "比这个更大。",
+          "source": ""
+        },
+        {
+          "es": "Lo que quiero.",
+          "zh": "我想要的。",
+          "source": ""
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "creer que (认为)",
+        "más que (比……多)",
+        "tener que (必须)",
+        "lo que (……的东西/事)",
+        "así que (所以)"
+      ]
+    },
+    {
+      "id": "no",
+      "spanish": "no",
+      "phonetic": "/no/",
+      "pos": "adv.",
+      "chinese": "不；不是",
+      "examples": [
+        {
+          "es": "No lo sé.",
+          "zh": "我不知道。",
+          "source": ""
+        },
+        {
+          "es": "Todavía no.",
+          "zh": "还没有。",
+          "source": ""
+        },
+        {
+          "es": "¿No te gusta?",
+          "zh": "你不喜欢吗？",
+          "source": ""
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "sí"
+      ],
+      "collocations": [
+        "no + verbo (否定)",
+        "ya no (不再)",
+        "todavía no (还没有)",
+        "no solo ... sino también (不仅……而且)"
+      ]
+    },
+    {
+      "id": "más",
+      "spanish": "más",
+      "phonetic": "/mas/",
+      "pos": "adv.",
+      "chinese": "更；更多；加号",
+      "examples": [
+        {
+          "es": "Quiero más.",
+          "zh": "我想要更多。",
+          "source": ""
+        },
+        {
+          "es": "Más o menos.",
+          "zh": "差不多。",
+          "source": ""
+        },
+        {
+          "es": "Es más fácil de lo que crees.",
+          "zh": "比你想的更容易。",
+          "source": ""
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "menos"
+      ],
+      "collocations": [
+        "más o menos (差不多)",
+        "más que (比……多)",
+        "más de + número (多于)",
+        "nada más (其他的没了/就这些)"
+      ]
+    },
+    {
+      "id": "pero",
+      "spanish": "pero",
+      "phonetic": "/ˈpeɾo/",
+      "pos": "conj.",
+      "chinese": "但是",
+      "examples": [
+        {
+          "es": "Quiero ir, pero no puedo.",
+          "zh": "我想去，但不能。",
+          "source": ""
+        },
+        {
+          "es": "Es caro pero bueno.",
+          "zh": "贵但好。",
+          "source": ""
+        },
+        {
+          "es": "Pero ¿por qué?",
+          "zh": "但是为什么？",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "sin embargo",
+        "no obstante"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "pero + frase (但是……)",
+        "no ... pero (不……但是)",
+        "¡pero bueno! (真是的!)"
+      ]
+    },
+    {
+      "id": "también",
+      "spanish": "también",
+      "phonetic": "/tamˈbjen/",
+      "pos": "adv.",
+      "chinese": "也；还",
+      "examples": [
+        {
+          "es": "Yo también.",
+          "zh": "我也是。",
+          "source": ""
+        },
+        {
+          "es": "También hablo inglés.",
+          "zh": "我也说英语。",
+          "source": ""
+        },
+        {
+          "es": "Puedo ir yo también.",
+          "zh": "我也可以去。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "además",
+        "igualmente"
+      ],
+      "antonyms": [
+        "tampoco"
+      ],
+      "collocations": [
+        "yo también (我也是)",
+        "también + verbo (也做某事)",
+        "y también (而且还有)"
+      ]
+    },
+    {
+      "id": "comer",
+      "spanish": "comer",
+      "phonetic": "/koˈmeɾ/",
+      "pos": "v.",
+      "chinese": "吃",
+      "examples": [
+        {
+          "es": "Vamos a comer.",
+          "zh": "我们去吃饭吧。",
+          "source": ""
+        },
+        {
+          "es": "¿Qué quieres comer?",
+          "zh": "你想吃什么？",
+          "source": ""
+        },
+        {
+          "es": "No comas tan rápido.",
+          "zh": "别吃那么快。",
+          "source": ""
+        },
+        {
+          "es": "Me gusta comer fruta.",
+          "zh": "我喜欢吃水果。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "almorzar"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "comer fuera (在外面吃)",
+        "dar de comer (喂)",
+        "comer sano (健康饮食)"
+      ],
+      "conjugations": {
+        "present": [
+          "como",
+          "comes",
+          "come",
+          "comemos",
+          "coméis",
+          "comen"
+        ],
+        "preterite": [
+          "comí",
+          "comiste",
+          "comió",
+          "comimos",
+          "comisteis",
+          "comieron"
+        ],
+        "imperfect": [
+          "comía",
+          "comías",
+          "comía",
+          "comíamos",
+          "comíais",
+          "comían"
+        ]
+      }
+    },
+    {
+      "id": "vivir",
+      "spanish": "vivir",
+      "phonetic": "/biˈβiɾ/",
+      "pos": "v.",
+      "chinese": "生活；居住",
+      "examples": [
+        {
+          "es": "Vivo en Madrid.",
+          "zh": "我住在马德里。",
+          "source": ""
+        },
+        {
+          "es": "¡Viva España!",
+          "zh": "西班牙万岁！",
+          "source": ""
+        },
+        {
+          "es": "Vivimos tiempos difíciles.",
+          "zh": "我们生活在困难时期。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "residir",
+        "habitar"
+      ],
+      "antonyms": [
+        "morir"
+      ],
+      "collocations": [
+        "vivir en (住在)",
+        "vivir de (靠……为生)",
+        "viva + n. (……万岁)"
+      ],
+      "conjugations": {
+        "present": [
+          "vivo",
+          "vives",
+          "vive",
+          "vivimos",
+          "vivís",
+          "viven"
+        ],
+        "preterite": [
+          "viví",
+          "viviste",
+          "vivió",
+          "vivimos",
+          "vivisteis",
+          "vivieron"
+        ],
+        "imperfect": [
+          "vivía",
+          "vivías",
+          "vivía",
+          "vivíamos",
+          "vivíais",
+          "vivían"
+        ]
+      }
+    },
+    {
+      "id": "trabajar",
+      "spanish": "trabajar",
+      "phonetic": "/tɾaβaˈxaɾ/",
+      "pos": "v.",
+      "chinese": "工作",
+      "examples": [
+        {
+          "es": "Trabajo en una oficina.",
+          "zh": "我在办公室工作。",
+          "source": ""
+        },
+        {
+          "es": "Hay que trabajar duro.",
+          "zh": "必须努力工作。",
+          "source": ""
+        },
+        {
+          "es": "¿En qué trabajas?",
+          "zh": "你做什么工作？",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "laborar"
+      ],
+      "antonyms": [
+        "descansar"
+      ],
+      "collocations": [
+        "trabajar en (在……工作)",
+        "trabajar duro (努力工作)",
+        "trabajar de (从事……职业)"
+      ],
+      "conjugations": {
+        "present": [
+          "trabajo",
+          "trabajas",
+          "trabaja",
+          "trabajamos",
+          "trabajáis",
+          "trabajan"
+        ],
+        "preterite": [
+          "trabajé",
+          "trabajaste",
+          "trabajó",
+          "trabajamos",
+          "trabajasteis",
+          "trabajaron"
+        ],
+        "imperfect": [
+          "trabajaba",
+          "trabajabas",
+          "trabajaba",
+          "trabajábamos",
+          "trabajabais",
+          "trabajaban"
+        ]
+      }
+    },
+    {
+      "id": "leer",
+      "spanish": "leer",
+      "phonetic": "/leˈeɾ/",
+      "pos": "v.",
+      "chinese": "读；阅读",
+      "examples": [
+        {
+          "es": "Me gusta leer.",
+          "zh": "我喜欢阅读。",
+          "source": ""
+        },
+        {
+          "es": "¿Has leído este libro?",
+          "zh": "你读过这本书吗？",
+          "source": ""
+        },
+        {
+          "es": "Leo el periódico cada mañana.",
+          "zh": "我每天早上读报纸。",
+          "source": ""
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "leer un libro (读书)",
+        "leer en voz alta (大声读)",
+        "leer la mente (读心)"
+      ],
+      "conjugations": {
+        "present": [
+          "leo",
+          "lees",
+          "lee",
+          "leemos",
+          "leéis",
+          "leen"
+        ],
+        "preterite": [
+          "leí",
+          "leíste",
+          "leyó",
+          "leímos",
+          "leísteis",
+          "leyeron"
+        ],
+        "imperfect": [
+          "leía",
+          "leías",
+          "leía",
+          "leíamos",
+          "leíais",
+          "leían"
+        ]
+      }
+    },
+    {
+      "id": "escribir",
+      "spanish": "escribir",
+      "phonetic": "/eskɾiˈβiɾ/",
+      "pos": "v.",
+      "chinese": "写",
+      "examples": [
+        {
+          "es": "Escríbeme cuando llegues.",
+          "zh": "你到了给我写信。",
+          "source": ""
+        },
+        {
+          "es": "Escribo un diario.",
+          "zh": "我写日记。",
+          "source": ""
+        },
+        {
+          "es": "¿Cómo se escribe?",
+          "zh": "怎么写？",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "redactar"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "escribir a mano (手写)",
+        "escribir un mensaje (写消息)",
+        "escribir bien/mal (写得好/不好)"
+      ],
+      "conjugations": {
+        "present": [
+          "escribo",
+          "escribes",
+          "escribe",
+          "escribimos",
+          "escribís",
+          "escriben"
+        ],
+        "preterite": [
+          "escribí",
+          "escribiste",
+          "escribió",
+          "escribimos",
+          "escribisteis",
+          "escribieron"
+        ],
+        "imperfect": [
+          "escribía",
+          "escribías",
+          "escribía",
+          "escribíamos",
+          "escribíais",
+          "escribían"
+        ]
+      }
+    },
+    {
+      "id": "dormir",
+      "spanish": "dormir",
+      "phonetic": "/doɾˈmiɾ/",
+      "pos": "v.",
+      "chinese": "睡觉",
+      "examples": [
+        {
+          "es": "Voy a dormir.",
+          "zh": "我要去睡觉了。",
+          "source": ""
+        },
+        {
+          "es": "No puedo dormir.",
+          "zh": "我睡不着。",
+          "source": ""
+        },
+        {
+          "es": "Duerme ocho horas al día.",
+          "zh": "他/她每天睡八小时。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "descansar"
+      ],
+      "antonyms": [
+        "despertar"
+      ],
+      "collocations": [
+        "dormir bien (睡得好)",
+        "irse a dormir (去睡觉)",
+        "dormir la siesta (午睡)"
+      ],
+      "conjugations": {
+        "present": [
+          "duermo",
+          "duermes",
+          "duerme",
+          "dormimos",
+          "dormís",
+          "duermen"
+        ],
+        "preterite": [
+          "dormí",
+          "dormiste",
+          "durmió",
+          "dormimos",
+          "dormisteis",
+          "durmieron"
+        ],
+        "imperfect": [
+          "dormía",
+          "dormías",
+          "dormía",
+          "dormíamos",
+          "dormíais",
+          "dormían"
+        ]
+      }
+    },
+    {
+      "id": "conocer",
+      "spanish": "conocer",
+      "phonetic": "/konoˈθeɾ/",
+      "pos": "v.",
+      "chinese": "认识；了解",
+      "examples": [
+        {
+          "es": "Mucho gusto en conocerte.",
+          "zh": "很高兴认识你。",
+          "source": ""
+        },
+        {
+          "es": "Conozco bien esta ciudad.",
+          "zh": "我很了解这个城市。",
+          "source": ""
+        },
+        {
+          "es": "No conozco a nadie aquí.",
+          "zh": "我在这里不认识任何人。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "saber"
+      ],
+      "antonyms": [
+        "ignorar"
+      ],
+      "collocations": [
+        "conocer a alguien (认识某人)",
+        "conocer un lugar (了解一个地方)",
+        "darse a conocer (自我介绍)"
+      ],
+      "conjugations": {
+        "present": [
+          "conozco",
+          "conoces",
+          "conoce",
+          "conocemos",
+          "conocéis",
+          "conocen"
+        ],
+        "preterite": [
+          "conocí",
+          "conociste",
+          "conoció",
+          "conocimos",
+          "conocisteis",
+          "conocieron"
+        ],
+        "imperfect": [
+          "conocía",
+          "conocías",
+          "conocía",
+          "conocíamos",
+          "conocíais",
+          "conocían"
+        ]
+      }
+    },
+    {
+      "id": "pensar",
+      "spanish": "pensar",
+      "phonetic": "/penˈsaɾ/",
+      "pos": "v.",
+      "chinese": "想；思考",
+      "examples": [
+        {
+          "es": "Pienso que sí.",
+          "zh": "我想是的。",
+          "source": ""
+        },
+        {
+          "es": "Déjame pensar.",
+          "zh": "让我想想。",
+          "source": ""
+        },
+        {
+          "es": "¿En qué piensas?",
+          "zh": "你在想什么？",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "creer",
+        "reflexionar"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "pensar en (想念/考虑)",
+        "pensar + infinitivo (打算做)",
+        "pensar que (认为)"
+      ],
+      "conjugations": {
+        "present": [
+          "pienso",
+          "piensas",
+          "piensa",
+          "pensamos",
+          "pensáis",
+          "piensan"
+        ],
+        "preterite": [
+          "pensé",
+          "pensaste",
+          "pensó",
+          "pensamos",
+          "pensasteis",
+          "pensaron"
+        ],
+        "imperfect": [
+          "pensaba",
+          "pensabas",
+          "pensaba",
+          "pensábamos",
+          "pensabais",
+          "pensaban"
+        ]
+      }
+    },
+    {
+      "id": "salir",
+      "spanish": "salir",
+      "phonetic": "/saˈliɾ/",
+      "pos": "v.",
+      "chinese": "出去；离开",
+      "examples": [
+        {
+          "es": "Salgo de casa a las ocho.",
+          "zh": "我八点出门。",
+          "source": ""
+        },
+        {
+          "es": "¿Salimos esta noche?",
+          "zh": "今晚我们出去吗？",
+          "source": ""
+        },
+        {
+          "es": "Todo va a salir bien.",
+          "zh": "一切都会好起来的。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "irse",
+        "partir"
+      ],
+      "antonyms": [
+        "entrar"
+      ],
+      "collocations": [
+        "salir de (从……出去)",
+        "salir con (和……约会)",
+        "salir bien/mal (顺利/不顺利)"
+      ],
+      "conjugations": {
+        "present": [
+          "salgo",
+          "sales",
+          "sale",
+          "salimos",
+          "salís",
+          "salen"
+        ],
+        "preterite": [
+          "salí",
+          "saliste",
+          "salió",
+          "salimos",
+          "salisteis",
+          "salieron"
+        ],
+        "imperfect": [
+          "salía",
+          "salías",
+          "salía",
+          "salíamos",
+          "salíais",
+          "salían"
+        ]
+      }
+    },
+    {
+      "id": "gustar",
+      "spanish": "gustar",
+      "phonetic": "/ɡusˈtaɾ/",
+      "pos": "v.",
+      "chinese": "喜欢；使喜欢",
+      "examples": [
+        {
+          "es": "Me gusta el café.",
+          "zh": "我喜欢咖啡。",
+          "source": ""
+        },
+        {
+          "es": "¿Te gusta?",
+          "zh": "你喜欢吗？",
+          "source": ""
+        },
+        {
+          "es": "No me gusta nada.",
+          "zh": "我一点也不喜欢。",
+          "source": ""
+        }
+      ],
+      "synonyms": [
+        "agradar",
+        "encantar"
+      ],
+      "antonyms": [
+        "disgustar"
+      ],
+      "collocations": [
+        "gustar + infinitivo (喜欢做)",
+        "gustar mucho (非常喜欢)",
+        "me gusta más (我更喜欢)"
+      ],
+      "conjugations": {
+        "present": [
+          "gusto",
+          "gustas",
+          "gusta",
+          "gustamos",
+          "gustáis",
+          "gustan"
+        ],
+        "preterite": [
+          "gusté",
+          "gustaste",
+          "gustó",
+          "gustamos",
+          "gustasteis",
+          "gustaron"
+        ],
+        "imperfect": [
+          "gustaba",
+          "gustabas",
+          "gustaba",
+          "gustábamos",
+          "gustabais",
+          "gustaban"
+        ]
+      }
+    }
+  ]
+}
