@@ -1,9 +1,11 @@
 {
   "name": "AppleSpan - 背西语单词",
   "short_name": "AppleSpan",
-  "description": "西班牙语单词学习App，科学记忆，苹果陪你背单词",
-  "start_url": "./index.html",
+  "description": "西班牙语单词学习App，苹果陪你背单词",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait",
   "background_color": "#FFF8F0",
   "theme_color": "#E8453C",
@@ -11,19 +13,9 @@
   "icons": [
     {
       "src": "./icon.svg",
-      "sizes": "any",
+      "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any maskable"
-    },
-    {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
     }
   ]
 }

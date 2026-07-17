@@ -1370,6 +1370,12 @@
       </section>
     </main>
 
+    <!-- Install Banner -->
+    <div id="installBanner" style="display:none;position:fixed;top:0;left:0;right:0;z-index:300;background:var(--apple-red);color:#fff;padding:10px 16px;display:none;align-items:center;justify-content:space-between;gap:10px;font-size:14px;">
+      <span>📲 点击安装，像 App 一样使用！</span>
+      <button id="dismissBanner" style="background:rgba(255,255,255,0.2);border:none;color:#fff;padding:6px 14px;border-radius:20px;font-size:13px;cursor:pointer;white-space:nowrap;">知道了</button>
+    </div>
+
     <!-- Bottom Tab Nav -->
     <nav class="bottom-nav">
       <button class="nav-item active" data-page="learn">
@@ -2646,9 +2652,11 @@
     </div>
   </div>
 
-  <!-- ===== Service Worker ===== -->
+  <!-- ===== PWA Install + Service Worker ===== -->
   <script>
     let deferredPrompt = null;
+    const isStandalone = window.matchMedia('(display-mode: standalone)').matches;
+    const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
 
     // Register Service Worker
     if ('serviceWorker' in navigator) {
@@ -2657,35 +2665,46 @@
         .catch(err => console.log('SW registration skipped:', err.message));
     }
 
-    // Listen for install prompt
+    // Show top banner for all non-standalone users
+    function showInstallBanner() {
+      if (isStandalone || localStorage.getItem('appleSpan_bannerDismissed')) return;
+      document.getElementById('installBanner').style.display = 'flex';
+    }
+    setTimeout(showInstallBanner, 2000);
+
+    document.getElementById('dismissBanner').addEventListener('click', () => {
+      document.getElementById('installBanner').style.display = 'none';
+      localStorage.setItem('appleSpan_bannerDismissed', '1');
+    });
+
+    // Android/Chrome: beforeinstallprompt
     window.addEventListener('beforeinstallprompt', (e) => {
       e.preventDefault();
       deferredPrompt = e;
-      // Show install prompt after a few seconds
-      setTimeout(() => {
-        if (deferredPrompt && !localStorage.getItem('appleSpan_installDismissed')) {
-          document.getElementById('installPrompt').classList.remove('hidden');
-        }
-      }, 3000);
-    });
-
-    document.getElementById('btnInstall').addEventListener('click', async () => {
-      if (deferredPrompt) {
+      // Auto-trigger on banner click (or show modal)
+      document.getElementById('installBanner').onclick = () => {
         deferredPrompt.prompt();
-        const result = await deferredPrompt.userChoice;
-        console.log('Install:', result.outcome);
-        deferredPrompt = null;
-      }
-      document.getElementById('installPrompt').classList.add('hidden');
+        deferredPrompt.userChoice.then(r => {
+          console.log('Install:', r.outcome);
+          deferredPrompt = null;
+          document.getElementById('installBanner').style.display = 'none';
+        });
+      };
+      document.getElementById('installBanner').style.display = 'flex';
     });
 
-    document.getElementById('btnDismissInstall').addEventListener('click', () => {
-      document.getElementById('installPrompt').classList.add('hidden');
-      localStorage.setItem('appleSpan_installDismissed', '1');
-    });
+    // iOS guidance
+    if (isIOS && !isStandalone) {
+      setTimeout(() => {
+        document.getElementById('installBanner').style.display = 'flex';
+        document.getElementById('installBanner').querySelector('span').textContent =
+          '📲 点浏览器下方「分享」→「添加到主屏幕」';
+        document.getElementById('installBanner').onclick = null;
+      }, 2000);
+    }
 
-    // Hide install prompt if already installed
-    if (window.matchMedia('(display-mode: standalone)').matches) {
+    // Already installed
+    if (isStandalone) {
       console.log('🍎 Running in standalone mode');
     }
   </script>
